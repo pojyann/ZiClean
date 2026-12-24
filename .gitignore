@@ -1,0 +1,6 @@
+build/
+dist/
+installer/CleanerApp.ps1
+installer/readme.txt
+installer/fonts/
+*.exe

@@ -1,0 +1,48 @@
+﻿ZiClean v1.0 使用說明
+
+【怎麼開】
+用安裝檔安裝的：從桌面或開始功能表的「ZiClean」開啟。
+沒有安裝、直接用資料夾的：雙擊「啟動ZiClean.bat」，第一次開可以按「建立桌面捷徑」。
+要移除：在 Windows「設定 > 應用程式」找到ZiClean解除安裝，或用開始功能表裡的「解除安裝ZiClean」。
+想清 Windows 暫存和更新快取，按「以系統管理員重新開啟」。
+
+【分頁】
+一般清理　　暫存檔、當機記錄、Windows Update 暫存、安裝殘留暫存、Chrome／IE 快取、開發工具快取、資源回收筒
+程式清單　　已安裝的程式、位置（C 槽或 D 槽）和最後使用時間；超過一個月沒有使用紀錄的標黃色，只能當參考，不要只看它就解除安裝。安裝資料夾已不存在的程式標「僅剩紀錄」，檔案已經不在硬碟上
+殘留檔案　　解除安裝後留下、對不到任何程式的資料夾（預設不勾）
+重複照片　　同一張照片的不同畫質版本，保留解析度最高的那張（可加入多個資料夾一起比對）
+重複檔案　　內容完全一樣的檔案，保留最早的那份（可加入多個資料夾）
+
+手機照片：手機用 USB 接上時 Windows 不把它當一般資料夾，請先把照片複製到電腦再掃。
+大型與舊檔案　下載資料夾裡的大檔案和很久沒動的檔案（預設不勾）
+失效捷徑　　指向已經不存在程式的捷徑
+開機啟動　　停用或啟用開機自動執行的程式
+空間分析　　看哪些資料夾最佔空間
+硬碟優化　　顯示硬碟類型和健康狀態，固態硬碟做 TRIM、傳統硬碟做重組（需要系統管理員）
+
+【刪除方式】
+你的檔案（照片、重複檔、下載、殘留資料夾、捷徑）都丟資源回收筒，可以還原。
+如果檔案太大回收筒放不下，Windows 會先跳警告問你。
+暫存檔和快取直接刪除，程式需要時會自己重建。
+
+【設定】
+在「一般清理」按「設定」：
+・介面語言：中文或 English，儲存後程式會自動重新開啟
+・每週自動清理：選星期幾、幾點幾分，自動清你自己的暫存檔和快取（為了安全，不會用系統管理員權限執行）。電腦那時沒開的話，下次開機後會補做
+設定後不要搬動程式的資料夾，要搬的話先關閉自動清理再重新設定。
+
+【紀錄】
+每次清了什麼都記在 %LOCALAPPDATA%\PCSweeper\clean-log.txt，按「查看清理紀錄」可以看。
+
+【授權】
+© 2026 子覺 Zi Visual Studio　https://zi-visual.com/
+可以免費使用，也可以原封不動分享給別人，分享時請保留 LICENSE.txt 並註明製作者。不可修改、拆解或販售。詳見 LICENSE.txt。
+
+----------------------------------------
+ZiClean (English)
+Open ZiClean from the desktop or Start menu. To switch the language, go to "Quick clean" > "Settings" > Language.
+Your own files are always moved to the Recycle Bin. Temp files and caches are deleted directly.
+Weekly auto clean: choose the day and time in Settings.
+Log: %LOCALAPPDATA%\PCSweeper\clean-log.txt
+
+© 2026 子覺 Zi Visual Studio (https://zi-visual.com/). Free to use and to share unmodified with credit; no modification or resale. See LICENSE.txt.

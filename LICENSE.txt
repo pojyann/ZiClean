@@ -1,0 +1,30 @@
+ZiClean
+Copyright (c) 2026 子覺 Zi Visual Studio (https://zi-visual.com/). All rights reserved.
+
+【中文】
+你可以：
+1. 免費下載、安裝並使用 ZiClean，個人或公司內部使用皆可。
+2. 原封不動地分享 ZiClean 的安裝檔給其他人。分享時必須保留本授權檔，並清楚註明製作者為「子覺 Zi Visual Studio」，並附上 https://zi-visual.com/ 連結。
+
+你不可以：
+1. 修改、改作、翻譯、拆解、反組譯、反向工程本軟體或其任何部分。
+2. 複製本軟體的原始碼、介面設計、圖示或文字，用於其他作品。
+3. 移除或更改版權聲明與製作者署名，或以其他名義重新發布。
+4. 販售、出租、出借，或以任何方式收費散布本軟體。
+
+本軟體依現況提供，不附任何明示或默示的保證。使用本軟體造成的任何損失，製作者不負責任。清理前請自行確認要刪除的項目。
+本授權未明確授予的權利，一律由製作者保留。
+
+[English]
+You may:
+1. Download, install and use ZiClean free of charge, for personal or internal business use.
+2. Share the unmodified installer with others, provided this license file is kept and the author is clearly credited as "子覺 Zi Visual Studio" with the link https://zi-visual.com/.
+
+You may not:
+1. Modify, adapt, translate, decompile, disassemble or reverse engineer the software or any part of it.
+2. Copy its source code, interface design, icons or text into other works.
+3. Remove or alter the copyright notice or author credit, or redistribute it under another name.
+4. Sell, rent, lease or charge for distribution of the software in any way.
+
+The software is provided "as is", without warranty of any kind. The author is not liable for any loss arising from its use. Check what you are about to delete before cleaning.
+All rights not expressly granted are reserved by the author.
