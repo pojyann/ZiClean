@@ -36,7 +36,7 @@
 
 【授權】
 © 2026 子覺 Zi Visual Studio　https://zi-visual.com/
-可以免費使用，也可以原封不動分享給別人，分享時請保留 LICENSE.txt 並註明製作者。不可修改、拆解或販售。詳見 LICENSE.txt。
+免費、開放原始碼（MIT 授權）。可以使用、分享與修改，請保留版權與授權聲明。詳見 LICENSE.txt。
 
 ----------------------------------------
 ZiClean (English)
@@ -45,4 +45,4 @@ Your own files are always moved to the Recycle Bin. Temp files and caches are de
 Weekly auto clean: choose the day and time in Settings.
 Log: %LOCALAPPDATA%\PCSweeper\clean-log.txt
 
-© 2026 子覺 Zi Visual Studio (https://zi-visual.com/). Free to use and to share unmodified with credit; no modification or resale. See LICENSE.txt.
+© 2026 子覺 Zi Visual Studio (https://zi-visual.com/). Free and open source under the MIT License. See LICENSE.txt.

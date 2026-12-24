@@ -17,7 +17,7 @@ Windows 電腦清理工具，PowerShell 5.1 + WinForms 單檔程式，不常駐�
 - 未簽章，第一次執行時 Windows SmartScreen 可能會警告
 
 ## 授權
-免費使用，可原封不動分享並註明製作者；不可修改、拆解或販售。詳見 [LICENSE.txt](LICENSE.txt)。
+MIT 授權，可使用、分享、修改，請保留版權與授權聲明（子覺 Zi Visual Studio）。詳見 [LICENSE.txt](LICENSE.txt)。內附字型 Noto Sans TC 為 SIL OFL 1.1。
 
 ## 建置（製作者用）
 需要 Python 3 與 `makensis`。把 Noto Sans TC（SIL OFL 1.1）的 Regular／Bold／Black 靜態 TTF 放到 `installer/fonts/`，執行 `python3 build.py`，再把 `build/CleanerApp.ps1`、`USAGE.txt`（改名 `readme.txt`）、`LICENSE.txt` 複製到 `installer/`，執行 `makensis installer/setup.nsi`。
