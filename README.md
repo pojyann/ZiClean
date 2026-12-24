@@ -3,6 +3,8 @@
 Windows 電腦清理工具，PowerShell 5.1 + WinForms 單檔程式，不常駐、不裝背景服務。
 © 2026 子覺 Zi Visual Studio — https://zi-visual.com/
 
+**下載：[最新版安裝檔](https://github.com/pojyann/ZiClean/releases/latest)**　｜　[介紹網頁](https://pojyann.github.io/ZiClean/)
+
 ## 畫面
 ![一般清理](docs/1-clean.png)
 開啟後先掃描，勾選要清的項目，左邊是各功能分頁。
