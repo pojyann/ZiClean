@@ -3,6 +3,16 @@
 Windows 電腦清理工具，PowerShell 5.1 + WinForms 單檔程式，不常駐、不裝背景服務。
 © 2026 子覺 Zi Visual Studio — https://zi-visual.com/
 
+## 畫面
+![一般清理](docs/1-clean.png)
+開啟後先掃描，勾選要清的項目，左邊是各功能分頁。
+
+![掃描結果](docs/2-scanned.png)
+掃描後列出每一項可清出的空間；需要系統管理員的項目會變灰。
+
+![設定](docs/3-settings.png)
+設定頁可切換中文／English，並設定每週自動清理的星期與時間。
+
 ## 功能
 - 一般清理：暫存檔、瀏覽器快取（Chrome、Edge、IE）、縮圖快取、當機記錄、安裝殘留、資源回收筒
 - 程式清單：程式、位置（C 槽或 D 槽）、最後使用時間；不會自動移除任何程式
